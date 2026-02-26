@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Słownik</title>
+</head>
+<body>
+<p style="text-align: center;"><em>Oto słownik wielu użytecznych pojęć HTML dla twojej własnej strony.</em></p>
+
+<dl>
+  <dt>HTML</dt>
+  <dd>HTML (<strong>HyperText Markup Language</strong>) to język znaczników, który umożliwia tworzenie struktury stron internetowych. Używa się go do określania struktury treści za pomocą <code>&lt;tag&gt;</code>.</dd>
+
+  <dt>CSS</dt>
+  <dd>CSS (<strong>Cascading Style Sheets</strong>) to język służący do definiowania stylów stron internetowych, takich jak <strong>kolory</strong>, <strong>czcionki</strong> czy <strong>układ</strong> elementów. Przykład użycia: <code>color: red;</code>.</dd>
+
+  <dt>Tag</dt>
+  <dd><strong>Tag</strong> to podstawowy element składni HTML, który opisuje strukturę dokumentu. Przykład tagu: <code>&lt;a&gt;</code> służy do tworzenia odnośników.</dd>
+
+  <dt>Atrybut</dt>
+  <dd><strong>Atrybuty</strong> są właściwościami tagów, które dostarczają dodatkowych informacji. Na przykład atrybut <code>href</code> w tagu <code>&lt;a&gt;</code> określa adres URL, do którego prowadzi odnośnik: <em>&lt;a href="https://example.com"&gt;</em>.</dd>
+
+  <dt>Element</dt>
+  <dd><strong>Element HTML</strong> to kombinacja tagu otwierającego, zawartości i tagu zamykającego. Przykład: <code>&lt;p&gt;To jest paragraf&lt;/p&gt;</code>.</dd>
+
+  <dt>DOM</dt>
+  <dd><strong>DOM</strong> (<strong>Document Object Model</strong>) to model dokumentu, który pozwala na programowe manipulowanie strukturą strony. Dzięki <code>document.getElementById()</code> możemy zmienić zawartość elementu na stronie.</dd>
+</dl>
+
+<h2>Znaczniki formatowania</h2>
+
+    <ul>
+        <li><strong>strong</strong> – służy do wyróżniania tekstu poprzez pogrubienie, zazwyczaj używane do podkreślenia ważnych fragmentów.</li>
+        <li><em>em</em> – służy do wyróżnienia tekstu poprzez pochlenie, zazwyczaj wykorzystywane do wyrażenia intencji lub nacisku.</li>
+        <li><u>u</u> – służy do podkreślania tekstu, choć w nowoczesnych stronach internetowych rzadziej używany, aby uniknąć mylenia z linkami.</li>
+        <li><s>s</s> – używane do przekreślania tekstu, co może oznaczać, że jest to tekst nieaktualny lub błędny.</li>
+        <li><mark>mark</mark> – zaznacza tekst, zazwyczaj wykorzystywane do wyróżniania ważnych fragmentów w kontekście wyszukiwania.</li>
+        <li><sup>sup</sup> – używane do umieszczania tekstu w górnym indeksie, np. w matematyce (potęgi).</li>
+        <li><sub>sub</sub> – używane do umieszczania tekstu w dolnym indeksie, np. w chemii (wzory chemiczne).</li>
+        <li><code>code</code> – służy do wyświetlania fragmentów kodu komputerowego w czcionce stałej szerokości.</li>
+        <li><blockquote>blockquote</blockquote> – używane do cytowania większych fragmentów tekstów, zazwyczaj wyróżnionych wizualnie.</li>
+    </ul>
+
+    <h3>Porównanie znaczników formatowania</h3>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Znacznik</th>
+                <th>Efekt</th>
+                <th>Przykład użycia</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>strong</strong></td>
+                <td>Pogrubienie tekstu, zazwyczaj dla podkreślenia ważności.</td>
+                <td><code>&lt;strong&gt;ważny tekst&lt;/strong&gt;</code></td>
+            </tr>
+            <tr>
+                <td><em>em</em></td>
+                <td>Pochylenie tekstu, używane dla podkreślenia intencji lub nacisku.</td>
+                <td><code>&lt;em&gt;tekst do podkreślenia&lt;/em&gt;</code></td>
+            </tr>
+            <tr>
+                <td><u>u</u></td>
+                <td>Podkreślenie tekstu, zazwyczaj dla wyróżnienia.</td>
+                <td><code>&lt;u&gt;podkreślony tekst&lt;/u&gt;</code></td>
+            </tr>
+            <tr>
+                <td><mark>mark</mark></td>
+                <td>Wyróżnienie tekstu, zazwyczaj dla podkreślenia ważnych fragmentów.</td>
+                <td><code>&lt;mark&gt;ważny fragment&lt;/mark&gt;</code></td>
+            </tr>
+        </tbody>
+    </table>
+
+<br>
+<ul>
+  <li type="circle"><a href="index.html">Strona główna</a></li>
+  <li type="circle"><a href="artykuly.html">Artykuły</a></li>
+  <li type="square"><a href="slownik.html">Słownik</a></li>
+</ul>
+</body>
+</html>
